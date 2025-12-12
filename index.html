@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <header>
+        <img src="natheer.png" alt="natheer logo" class="logo">
+        <nav class="nevigation">
+            <ul>
+                <a href="about.html">About Us</a>
+                <a href="contact.html" class="Contact Us">Contact Us</a>
+                <a href="services.html" class="Services">Services</a>
+            </ul>
+        </nav>
+
+    </header>
+
+    <div class="dashboard-container">
+
+        <h1 class="title">Security Dashboard</h1>
+
+        <div class="stats">
+
+            <div class="card">
+                <h3>Total Events</h3>
+                <p>24</p>
+            </div>
+
+            <div class="card">
+                <h3>Critical Alerts</h3>
+                <p class="red">102</p>
+            </div>
+
+            <div class="card">
+                <h3>Medium Alerts</h3>
+                <p class="yellow">222</p>
+            </div>
+
+            <div class="card">
+                <h3>Connected Cameras</h3>
+                <p class="green">432</p>
+            </div>
+
+        </div>
+
+    </div>
+    <div class="latest-detections">
+        <h2>Latest Detections</h2>
+
+        <div class="detection-item critical">
+            <p><strong>Fight Detected</strong> – 10:22 AM (Camera 3)</p>
+            <span>Critical</span>
+        </div>
+
+        <div class="detection-item medium">
+            <p><strong>Crowd Gathering</strong> – 10:15 AM (Camera 1)</p>
+            <span>Medium</span>
+        </div>
+
+        <div class="detection-item normal">
+            <p><strong>Normal Activity</strong> – 09:50 AM (Camera 4)</p>
+            <span>Normal</span>
+        </div>
+
+    </div>
+
+    <!-- Cameras Section -->
+    <section class="cameras-section">
+        <h2>Connected Cameras</h2>
+
+        <div class="cameras-grid">
+
+            <div class="camera-card">
+                <video src="IMG_2024.MP4" autoplay muted loop playsinline></video>
+                <div class="camera-info">
+                    <h3>Camera 1</h3>
+                    <p>Status: <span class="online">Online</span></p>
+                    <p>Last Active: Now</p>
+                </div>
+            </div>
+
+            <div class="camera-card">
+                <video src="IMG_2025.MP4" autoplay muted loop playsinline></video>
+                <div class="camera-info">
+                    <h3>Camera 2</h3>
+                    <p>Status: <span class="online">Online</span></p>
+                    <p>Last Active: Now</p>
+                </div>
+            </div>
+
+            <div class="camera-card">
+                <img src="camera3.jpg" alt="Camera 3">
+                <div class="camera-info">
+                    <h3>Camera 3</h3>
+                    <p>Status: <span class="offline">offline</span></p>
+                    <p>Last Active: 10:10 AM</p>
+                </div>
+            </div>
+
+            <div class="camera-card">
+                <video src="IMG_2026.MP4" autoplay muted loop playsinline></video>
+                <div class="camera-info">
+                    <h3>Entrance Camera</h3>
+                    <p>Status: <span class="online">Online</span></p>
+                    <p>Last Active: Now</p>
+                </div>
+            </div>
+
+        </div>
+        <section class="natheer-comparison">
+            <h2>Natheer Accuracy Comparison</h2>
+
+            <div class="comparison-grid">
+
+                <div class="video-box">
+                    <h3>Without Natheer</h3>
+                    <video src="IMG_2027.MP4" autoplay muted loop playsinline></video>
+                </div>
+
+                <div class="video-box">
+                    <h3>With Natheer</h3>
+                    <video src="IMG_2028.mp4" autoplay muted loop playsinline></video>
+                </div>
+
+            </div>
+        </section>
+    </section>
+    <section class="how-it-works">
+        <h2>How the System Works</h2>
+
+        <div class="steps-container">
+
+            <div class="step-box">
+                <h3>1. Live Video Input</h3>
+                <p>The system receives real-time video streams from cameras.</p>
+            </div>
+
+            <div class="step-box">
+                <h3>2. AI Processing</h3>
+                <p>Advanced AI models analyze movement and detect unusual events instantly.</p>
+            </div>
+
+            <div class="step-box">
+                <h3>3. Event Classification</h3>
+                <p>Each detected activity is classified such as: fights, theft, crowd gathering, or normal activity.</p>
+            </div>
+
+            <div class="step-box">
+                <h3>4. Alert Notification</h3>
+                <p>Alerts are automatically sent to the concerned authority without any human intervention.</p>
+            </div>
+        </div>
+    </section>
+    <section class="arabic-info">
+        <h2>الهدف من نظام نذير</h2>
+        <p>
+            يهدف نظام <strong>نذير</strong> إلى رفع مستوى الأمان من خلال مراقبة الأحداث
+            في الوقت الحقيقي واكتشاف الحالات غير الطبيعية فور حدوثها.
+        </p>
+
+        <h2>التقنية المستخدمة</h2>
+        <p>
+            يعتمد نذير على تقنيات الذكاء الاصطناعي ومعالجة الفيديو المباشرة لتحليل الحركة
+            والتعرف على الأنماط واكتشاف السلوك غير المعتاد بدقة عالية.
+        </p>
+
+        <h2>ليش نذير؟</h2>
+        <p>
+            يتميز نذير بسرعة استجابة عالية جداً، حيث يعمل على كشف الحدث فور وقوعه
+            وإرسال التنبيه مباشرة بدون أي تأخير، مما يضمن سرعة اتخاذ القرار في اللحظة الحرجة.
+        </p>
+
+        <h2>كيف يقلل الجريمة؟</h2>
+        <p>
+            من خلال اكتشاف السلوكيات الخطرة مبكراً وتنبيه الجهات المعنية، يساعد النظام
+            في منع تطور الموقف وتقليل احتمالية وقوع الجرائم قبل حدوثها.
+        </p>
+    </section>
+    </div>
+    </section>
+
+
+    <section class="content">
+        <h1>Welcome</h1>
+        <p>NATHEER WEBSITE.</p>
+    </section>
+    <footer>
+        <p>© 2025 Natheer. ALL rights reserved.</p>
+    </footer>
